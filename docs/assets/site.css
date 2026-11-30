@@ -1831,6 +1831,10 @@ pre:hover .copy-btn, .card:hover .copy-btn {
   background: var(--amber-100);
   color: var(--amber-500);
 }
+.cl-tag.docs {
+  background: var(--green-100);
+  color: var(--green-500);
+}
 .cl-tag.break {
   background: var(--red-100);
   color: var(--red-400);
