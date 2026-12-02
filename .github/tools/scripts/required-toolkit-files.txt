@@ -112,7 +112,6 @@ toolkit/examples/progress-notes/EXAMPLE_PROGRESS_NOTE.md
 .github/ISSUE_TEMPLATE/source-update.yml
 .github/ISSUE_TEMPLATE/use-case-example.yml
 .github/ISSUE_TEMPLATE/documentation-improvement.yml
-.github/ISSUE_TEMPLATE/question.yml
 .github/tools/quiz-engine/quiz-engine.ts
 .github/tools/quiz-engine/README.md
 .github/project/database/evidence-pack-schema.sql

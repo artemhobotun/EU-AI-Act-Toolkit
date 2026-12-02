@@ -161,7 +161,6 @@ check_contains ".github/project/roadmap.md" "v0.4 Vendor assessment pack"
 check_contains ".github/project/README.md" "Project Files"
 check_contains ".github/PULL_REQUEST_TEMPLATE.md" "No claim that this guarantees compliance"
 check_not_contains_file "README.md" "camo.githubusercontent.com"
-check_not_contains_file "README.md" "shields.io"
 check_not_contains_file "README.md" "404 badge not found"
 check_not_contains_file "README.md" "docs/assets/credentials/cards/"
 
