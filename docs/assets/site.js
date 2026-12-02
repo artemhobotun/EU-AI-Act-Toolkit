@@ -241,18 +241,18 @@
     });
 
     // Score out of 100
-    const finalScore = Math.round((totalScoreObtained / (selfCheckQuestions.length * 10)) * 100);
-    window.currentQuizScore = finalScore;
+    const percentage = Math.round((totalScoreObtained / (selfCheckQuestions.length * 10)) * 100);
+    window.currentQuizScore = percentage;
 
     let readinessLevel = '';
     let recommendation = '';
     let color = '';
 
-    if (finalScore <= 45) {
+    if (percentage <= 33) {
       readinessLevel = 'Action Required (Low Readiness)';
       color = 'var(--red-400)';
       recommendation = 'You have minimal governance policies in place. Priority should be given to establishing an AI inventory, setting up basic tool parameters, and rolling out initial vendor due diligence.';
-    } else if (finalScore <= 75) {
+    } else if (percentage <= 66) {
       readinessLevel = 'Improving (Moderate Readiness)';
       color = 'var(--amber-500)';
       recommendation = 'You have active foundations! Expand your workflow: formalize staff safety training, finalize the system registry, and begin implementing detailed risk checks for Annex III systems.';
@@ -267,9 +267,9 @@
         <div style="position: relative; width: 140px; height: 140px; margin: 0 auto var(--s-5); display: flex; align-items: center; justify-content: center;">
           <svg style="position: absolute; transform: rotate(-90deg); width: 100%; height: 100%;">
             <circle cx="70" cy="70" r="60" stroke="rgba(255,255,255,0.05)" stroke-width="8" fill="none"></circle>
-            <circle cx="70" cy="70" r="60" stroke="${color}" stroke-dasharray="377" stroke-dashoffset="${377 - (377 * finalScore) / 100}" stroke-width="8" fill="none" style="transition: stroke-dashoffset 1s ease-out; stroke-linecap: round;"></circle>
+            <circle cx="70" cy="70" r="60" stroke="${color}" stroke-dasharray="377" stroke-dashoffset="${377 - (377 * percentage) / 100}" stroke-width="8" fill="none" style="transition: stroke-dashoffset 1s ease-out; stroke-linecap: round;"></circle>
           </svg>
-          <div style="font-size: var(--text-2xl); font-weight: 800; color: #fff;">${finalScore}%</div>
+          <div style="font-size: var(--text-2xl); font-weight: 800; color: #fff;">${percentage}%</div>
         </div>
         <h2 style="font-size: var(--text-2xl); color: ${color}; margin-bottom: var(--s-2);">${readinessLevel}</h2>
         <p style="color: var(--text-muted); font-size: var(--text-base); max-width: 500px; margin: 0 auto var(--s-6); line-height: 1.7;">
