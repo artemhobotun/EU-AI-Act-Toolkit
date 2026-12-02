@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://artemhobotun.github.io/EU-AI-Act-Toolkit/sitemap.xml

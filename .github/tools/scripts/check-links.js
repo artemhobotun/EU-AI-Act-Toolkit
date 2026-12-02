@@ -7,7 +7,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const docsDir = path.join(__dirname, '../docs');
+const docsDir = path.join(__dirname, '../../../docs');
 let broken = 0;
 let checked = 0;
 

@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const docsDir = path.join(__dirname, '../docs');
+const docsDir = path.join(__dirname, '../../../docs');
 const files = fs.readdirSync(docsDir).filter(f => f.endsWith('.html'));
 
 const index = [];

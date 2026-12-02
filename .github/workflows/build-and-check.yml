@@ -7,9 +7,9 @@ on:
     paths:
       - 'docs/**/*.html'
       - 'toolkit/**/*.md'
-      - 'scratch/build-*.js'
-      - 'scratch/validate-*.js'
-      - 'scratch/bump-*.js'
+      - '.github/tools/scripts/build-*.js'
+      - '.github/tools/scripts/validate-*.js'
+      - '.github/tools/scripts/bump-*.js'
   workflow_dispatch:
 
 permissions:
@@ -20,29 +20,29 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: ${{ github.head_ref }}
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: Validate front-matter in templates
-        run: node scratch/validate-frontmatter.js
+        run: node .github/tools/scripts/validate-frontmatter.js
 
       - name: Build Search Index
-        run: node scratch/build-search.js
+        run: node .github/tools/scripts/build-search.js
 
       - name: Build API JSONs (with front-matter metadata)
-        run: node scratch/build-api.js
+        run: node .github/tools/scripts/build-api.js
 
       - name: Build Template Versions snapshot
-        run: node scratch/build-versions.js
+        run: node .github/tools/scripts/build-versions.js
 
       - name: Check for broken internal links
-        run: node scratch/check-links.js
+        run: node .github/tools/scripts/check-links.js
 
       - name: Lint Markdown files
         run: |

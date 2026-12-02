@@ -10,7 +10,7 @@ const REQUIRED_FIELDS = ['title', 'category', 'applies_to', 'eu_ai_act_article',
 const VALID_STATUSES = ['current', 'needs-review', 'outdated', 'draft'];
 const VALID_CATEGORIES = ['starter', 'template', 'checklist', 'sector-pack', 'vendor', 'example', 'gpai', 'document'];
 
-const toolkitDir = path.join(__dirname, '../toolkit');
+const toolkitDir = path.join(__dirname, '../../../toolkit');
 let errors = 0;
 let checked = 0;
 
