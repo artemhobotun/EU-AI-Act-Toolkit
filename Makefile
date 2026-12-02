@@ -15,10 +15,11 @@ validate: ## Run frontmatter, link, toolkit quality, and HTML validation checks
 	bash .github/tools/scripts/check-toolkit-quality.sh
 	npx --yes html-validate --config .github/tools/dev/htmlvalidate.json docs/*.html
 
-build: ## Rebuild search index, API JSONs, versions registry, and starter pack
+build: ## Rebuild search index, API JSONs, versions registry, Excel worksheets, and starter pack
 	node .github/tools/scripts/build-search.js
 	node .github/tools/scripts/build-api.js
 	node .github/tools/scripts/build-versions.js
+	python3 .github/tools/scripts/build_worksheets.py
 	bash .github/tools/scripts/build-starter-pack.sh
 
 test: ## Run TypeScript quiz-engine unit tests
