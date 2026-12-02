@@ -208,6 +208,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 32px;">
           <button type="button" class="btn btn-primary" id="wizard-dl-md">📄 Download Decision (.md)</button>
           <button type="button" class="btn btn-outline" id="wizard-dl-json">📊 Download Decision (.json)</button>
+          <button type="button" class="btn btn-outline" onclick="window.print()">🖨️ Save as PDF</button>
           <button type="button" class="btn btn-gold" onclick="window.location.href='packs.html'">View Templates</button>
           <button type="button" class="btn btn-outline" id="wizard-restart">Start Over</button>
         </div>

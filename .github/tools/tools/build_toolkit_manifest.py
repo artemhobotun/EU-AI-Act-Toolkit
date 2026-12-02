@@ -19,7 +19,7 @@ def get_repo_root():
 
 def read_version(repo_root: Path) -> str:
     """Single-line semver from .github/tools/dev/VERSION (keeps repo root listing short)."""
-    path = repo_root / "maint" / "dev" / "VERSION"
+    path = repo_root / ".github" / "tools" / "dev" / "VERSION"
     if not path.is_file():
         return "0.0.0"
     text = path.read_text(encoding="utf-8").strip()

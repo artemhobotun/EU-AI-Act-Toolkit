@@ -297,6 +297,7 @@
         <div style="display: flex; gap: var(--s-3); justify-content: center; flex-wrap: wrap; margin-bottom: var(--s-8);">
           <button class="btn btn-primary" onclick="exportReadinessReport('markdown')">📄 Download Readiness Report (.md)</button>
           <button class="btn btn-outline" onclick="exportReadinessReport('json')">📊 Download Readiness Report (.json)</button>
+          <button class="btn btn-outline" onclick="window.print()">🖨️ Save as PDF</button>
           <button class="btn btn-gold" onclick="window.location.href='packs.html'">📦 Get Required Packs</button>
           <button class="btn btn-outline" onclick="window.startQuiz()">🔄 Restart Assessment</button>
         </div>

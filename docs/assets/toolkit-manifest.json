@@ -1,6 +1,6 @@
 {
   "title": "EU AI Act Toolkit",
-  "version": "0.0.0",
+  "version": "2.1.1",
   "description": "Practical AI governance readiness for SMEs",
   "repository": {
     "url": "https://github.com/artemhobotun/EU-AI-Act-Toolkit",
@@ -68,6 +68,6 @@
       "type": "agency"
     }
   ],
-  "generated": "2026-12-02T18:21:29.496504Z",
+  "generated": "2026-12-02T20:18:45.904136Z",
   "license": "CC0 1.0 Universal (Public Domain Dedication)"
 }

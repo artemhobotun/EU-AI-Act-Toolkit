@@ -303,6 +303,7 @@ Use the templates as a practical starting point, then adapt them to your sector,
 - [30-minute self-assessment](toolkit/starter-pack/printable/docs/guide/30-minute-readiness-self-assessment.md)
 - [One-page executive checklist](toolkit/starter-pack/printable/one-page-executive-checklist.md)
 - [Management briefing template](toolkit/starter-pack/management/management-briefing-template.md)
+- [SME Governance Worksheets (Excel `.xlsx`)](toolkit/starter-pack/eu-ai-act-sme-worksheets.xlsx)
 
 Build the ZIP locally:
 
