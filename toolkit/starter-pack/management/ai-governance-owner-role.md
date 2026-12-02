@@ -19,3 +19,4 @@ Lightweight SME roles:
 - **Management sponsor** - signs off on priorities and escalation.
 
 Responsibilities should stay simple, documented, and practical.
+

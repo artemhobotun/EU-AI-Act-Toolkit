@@ -44,3 +44,4 @@ if (broken > 0) {
   console.log(`✅ All links are valid!\n`);
   process.exit(0);
 }
+

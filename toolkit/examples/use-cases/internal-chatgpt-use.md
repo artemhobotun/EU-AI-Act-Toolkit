@@ -62,3 +62,4 @@ Put the tool in the inventory and give staff a short approved-use note.
 ## Disclaimer
 
 This is a readiness example only. It is not legal advice and does not provide compliance assurance.
+

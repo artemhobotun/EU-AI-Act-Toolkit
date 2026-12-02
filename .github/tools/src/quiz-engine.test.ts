@@ -86,3 +86,4 @@ describe('calculateScore', () => {
     expect(calculateScore(QUIZ_QUESTIONS, answers)).toBe(0);
   });
 });
+

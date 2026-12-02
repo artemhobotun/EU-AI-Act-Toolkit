@@ -52,3 +52,4 @@ Customer-facing use should be reviewed for transparency, logging, and human esca
 ## Decision record
 
 See [vendor-decision-record.md](../templates/vendor-decision-record.md).
+

@@ -20,3 +20,4 @@ htmlFiles.forEach(file => {
     console.log(`⚠️ Target block not found in ${file}`);
   }
 });
+

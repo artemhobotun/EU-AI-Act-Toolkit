@@ -76,3 +76,4 @@ if (errors > 0) {
 } else {
   console.log(`✅ All front-matter is valid!\n`);
 }
+

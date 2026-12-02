@@ -76,3 +76,4 @@ fs.writeFileSync(changelogPath, changelog, 'utf8');
 
 console.log(`✅ Bumped ${rel}: v${versionMatch[1]}.${versionMatch[2]}.${versionMatch[3]} → v${newVersion}`);
 console.log(`📋 Logged to TEMPLATE_CHANGELOG.md`);
+

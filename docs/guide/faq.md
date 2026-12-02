@@ -89,3 +89,4 @@ Review at least annually or after significant changes:
 - Search existing [GitHub discussions](https://github.com/artemhobotun/EU-AI-Act-Toolkit/discussions) and issues
 - Ask a question or start a conversation on [GitHub Discussions](https://github.com/artemhobotun/EU-AI-Act-Toolkit/discussions/new?category=q-a)
 - See [SUPPORT.md](../../.github/SUPPORT.md) for further guidance
+

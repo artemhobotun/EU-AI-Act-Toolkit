@@ -24,3 +24,4 @@ files.forEach(file => {
     console.log('Added language switcher to', file);
   }
 });
+

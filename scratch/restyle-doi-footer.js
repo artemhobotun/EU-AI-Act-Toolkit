@@ -37,3 +37,4 @@ htmlFiles.forEach(file => {
 
   fs.writeFileSync(filePath, content, 'utf8');
 });
+

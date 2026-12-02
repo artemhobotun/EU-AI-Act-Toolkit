@@ -26,3 +26,4 @@ See [credentials.md](credentials.md).
 ## No legal advice
 
 Maintainer activity is documentation and governance support only. It is not legal advice.
+

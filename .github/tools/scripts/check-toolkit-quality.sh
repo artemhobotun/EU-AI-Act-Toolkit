@@ -443,3 +443,4 @@ if [[ "$FAILURES" -gt 0 ]]; then
 fi
 
 printf 'Quality checks passed.\n'
+

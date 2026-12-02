@@ -17,3 +17,4 @@ describe('docs/assets/site.js quiz thresholds', () => {
     expect(src).not.toMatch(/percentage < 66/);
   });
 });
+

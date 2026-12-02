@@ -120,3 +120,4 @@ None of these are required now; the current registries serve their practical pur
 - Official sources (EUR-Lex, EC) are the authoritative references.
 - Use case attention levels are indicative; your context may differ.
 - Consult qualified professionals for legally significant decisions.
+

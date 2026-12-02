@@ -29,3 +29,4 @@ A small business should keep a short record of AI tools, owners, purposes, data 
 ## Compliance note
 
 This is a practical readiness note and not legal advice.
+

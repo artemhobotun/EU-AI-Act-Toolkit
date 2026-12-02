@@ -6,7 +6,7 @@ const htmlFiles = fs.readdirSync(docsDir).filter(f => f.endsWith('.html'));
 
 const newSidebar = `  <aside class="sidebar">
     <a href="index.html" class="logo">🇪🇺 EU AI Act Toolkit</a>
-    
+
     <div class="nav-section">
       <div class="nav-section-title">Core Actions</div>
       <nav>

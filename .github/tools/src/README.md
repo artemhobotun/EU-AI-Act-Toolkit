@@ -58,3 +58,4 @@ These commands run in GitHub Actions on every push and pull request.
 ## Important Note
 
 This scoring engine is a practical readiness aid. It does not constitute legal advice and does not determine compliance. Legal determinations require qualified professional review.
+

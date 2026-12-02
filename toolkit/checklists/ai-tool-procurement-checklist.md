@@ -58,3 +58,4 @@ This checklist is a practical control for SMEs. It does not provide compliance a
 - [ ] Conditions documented (policy updates, training, restricted use, monitoring, contract terms)
 - [ ] Inventory updated:
   - [../templates/ai-system-inventory.csv](../templates/ai-system-inventory.csv)
+

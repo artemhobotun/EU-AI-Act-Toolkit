@@ -11,3 +11,4 @@ This folder contains project-level documentation that supports the EU AI Act Too
 | roadmap.md | Project roadmap |
 
 These files are separated from the repository root to keep the main GitHub landing page clean and easy to scan.
+

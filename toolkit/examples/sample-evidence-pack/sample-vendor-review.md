@@ -41,3 +41,4 @@ This is fictional sample content only.
 - Security controls: role-based access and export controls
 - Support for EU AI Act readiness: vendor documentation only partial
 - Open questions: why certain scores are produced and whether the use should be escalated
+

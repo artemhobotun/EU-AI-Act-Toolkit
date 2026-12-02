@@ -29,3 +29,4 @@ SMEs can use this note as a reminder to keep AI governance work small, documente
 This note should be treated as a lightweight documentation item, not legal advice.
 
 Created through GitHub account: artemhobotun
+

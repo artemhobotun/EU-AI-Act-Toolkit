@@ -20,3 +20,4 @@ node scratch/bump-template-version.js toolkit/starter-pack/printable/30-minute-r
 | Date | Template | Change | Reason |
 |---|---|---|---|
 | 2026-05 | All templates | Initial v1.0 front-matter added | Baseline versioning system launch |
+

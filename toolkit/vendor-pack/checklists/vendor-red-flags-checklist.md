@@ -48,3 +48,4 @@ Use this checklist to spot vendor issues that may need escalation.
 - No clear escalation/support process
   - Why it matters: problems may not be handled in time.
   - Suggested next step: ask how incidents and complaints are handled.
+

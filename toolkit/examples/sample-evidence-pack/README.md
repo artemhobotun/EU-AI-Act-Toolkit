@@ -26,3 +26,4 @@ Northstar Bakery AS
 - [Sample vendor review](sample-vendor-review.md)
 - [Sample maintenance review log](sample-maintenance-review-log.md)
 - [Sample AI use policy excerpt](sample-ai-use-policy-excerpt.md)
+

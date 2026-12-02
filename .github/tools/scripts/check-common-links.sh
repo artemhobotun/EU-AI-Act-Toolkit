@@ -60,3 +60,4 @@ fi
 
 printf 'Link audit passed.\n'
 exit 0
+

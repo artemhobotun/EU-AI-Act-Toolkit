@@ -52,3 +52,4 @@ Lead scoring or prioritisation involving people may require deeper review.
 ## Decision record
 
 See [vendor-decision-record.md](../templates/vendor-decision-record.md).
+

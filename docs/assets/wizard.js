@@ -134,10 +134,10 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   }
-  
+
   function renderStep(stepId) {
     wizardContent.innerHTML = '';
-    
+
     if (results[stepId]) {
       renderResult(stepId);
       return;
@@ -152,7 +152,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Update Progress
     const totalSteps = 5; // Approx max depth
     const currentDepth = history.length;
-    wizardProgress.innerHTML = Array.from({length: totalSteps}).map((_, i) => 
+    wizardProgress.innerHTML = Array.from({length: totalSteps}).map((_, i) =>
       `<div class="wizard-dot ${i <= currentDepth ? 'active' : ''}"></div>`
     ).join('');
 
@@ -196,7 +196,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function renderResult(resultId) {
     const res = results[resultId];
     wizardProgress.innerHTML = `<div class="wizard-dot active" style="background: ${res.color}"></div>`;
-    
+
     // Highlight exact result node in visual tree
     updateVisualTree(resultId);
 

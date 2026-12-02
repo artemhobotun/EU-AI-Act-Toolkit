@@ -39,3 +39,4 @@ At minimum, record:
 3. Assign an owner per inventory row.
 4. Add links to evidence (vendor docs, contracts, DPIAs, internal decision notes).
 5. Review quarterly and after major releases.
+

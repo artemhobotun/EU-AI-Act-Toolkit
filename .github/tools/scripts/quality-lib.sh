@@ -78,3 +78,4 @@ check_hygiene_pattern() {
     pass "No files matching pattern: $pattern"
   fi
 }
+

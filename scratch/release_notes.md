@@ -39,3 +39,4 @@ Here is what's new in this major version:
 ## 💖 Community & Contributing
 
 We welcome community feedback! Jump into the [GitHub Discussions](https://github.com/artemhobotun/EU-AI-Act-Toolkit/discussions) to ask questions, share feedback, or propose templates. Let's make EU AI Act compliance open and accessible to all organisations!
+

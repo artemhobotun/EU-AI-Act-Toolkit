@@ -12,3 +12,4 @@ This folder contains the practical working materials for the EU AI Act Toolkit.
 | examples/ | Fictional examples and sample evidence packs |
 
 These materials are grouped under `toolkit/` to keep the repository root compact and easier to scan.
+

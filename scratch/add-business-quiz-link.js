@@ -29,3 +29,4 @@ fs.readdirSync(docsDir).forEach(file => {
     console.log(`[Warn] Could not find target pattern in ${file}.`);
   }
 });
+

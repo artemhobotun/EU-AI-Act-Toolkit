@@ -108,3 +108,4 @@ function buildTemplatesApi() {
 
 buildGlossaryApi();
 buildTemplatesApi();
+

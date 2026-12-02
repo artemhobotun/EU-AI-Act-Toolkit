@@ -68,3 +68,4 @@ Do not buy first and ask questions later. Capture vendor answers before approval
 ## Disclaimer
 
 This is a readiness example only. It is not legal advice and does not provide compliance assurance.
+

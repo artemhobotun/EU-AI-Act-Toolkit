@@ -77,3 +77,4 @@ The Pages site is static and does not intentionally collect form submissions.
 The browser-side self-check should not be treated as a data collection system.
 
 </details>
+

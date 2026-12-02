@@ -77,3 +77,4 @@ Use this short assessment to get a quick first view of your AI readiness work. I
 - [Basic risk screening starter](basic-risk-screening-starter.md)
 - [Vendor review starter](vendor-review-starter.md)
 - [Evidence folder structure](evidence-folder-structure.md)
+

@@ -68,3 +68,4 @@ Use wording such as:
 **Scope:** This standard applies to issues, pull requests, discussions, and other project spaces.
 
 </details>
+

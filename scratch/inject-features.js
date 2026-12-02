@@ -47,3 +47,4 @@ for (const file of htmlFiles) {
   fs.writeFileSync(fullPath, content, 'utf8');
   console.log(`Injected features into ${file}`);
 }
+
