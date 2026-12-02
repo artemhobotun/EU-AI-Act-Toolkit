@@ -5,6 +5,9 @@
     },
     {
       "pattern": "^https://digital-strategy.ec.europa.eu"
+    },
+    {
+      "pattern": "^https://www.linkedin.com"
     }
   ],
   "timeout": "10s",

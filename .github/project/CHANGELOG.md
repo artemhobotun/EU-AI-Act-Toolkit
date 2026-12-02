@@ -6,6 +6,24 @@ The project follows a lightweight approach to versioning while the toolkit stabi
 
 ## Unreleased
 
+## v2.1.1 — Maintenance, CI & SEO Fixes (2026-12-02)
+
+### CI, Validation & Tooling
+
+- Updated `.gitattributes` Linguist rules for `.github/tools/scripts/*.js`, `.github/tools/scripts/*.ps1`, and `.github/tools/docker/Dockerfile`.
+- Added root `Makefile` with `help`, `validate`, `build`, `test`, `docker-build`, `docker-run`, and `all` targets.
+- Extended `.github/tools/scripts/check-links.js` with `--external` support (reusing `.github/linters/.mlc-config.json`) and enabled external HTML link checking in `.github/workflows/build-and-check.yml`.
+- Updated GitHub Actions workflows and removed temporary `scratch/` artifacts, keeping scripts organized under `.github/tools/scripts/`.
+- Verified TypeScript quiz engine parity with `docs/assets/site.js` (`site-quiz-parity.test.ts`).
+
+### Database, Packaging & SEO
+
+- Added `.github/project/database/queries-and-views.sql` with audit views (`v_high_risk_systems`, `v_overdue_reviews`, `v_open_incidents`) and quarterly governance / Evidence Pack analytical queries.
+- Added `.github/tools/scripts/build-starter-pack.ps1` as a native Windows PowerShell equivalent of `build-starter-pack.sh`.
+- Included SEO metadata, sitemap, and `robots.txt` improvements for the GitHub Pages site.
+
+### Previous Unreleased Notes
+
 ### Repository layout
 
 - TypeScript quiz engine and tests moved from root **`src/`** to **`tools/src/`** (update bookmarks and PR templates that referenced `src/`).

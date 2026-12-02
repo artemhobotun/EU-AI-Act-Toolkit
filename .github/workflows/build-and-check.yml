@@ -44,6 +44,10 @@ jobs:
       - name: Check for broken internal links
         run: node .github/tools/scripts/check-links.js
 
+      - name: Check external links in HTML docs
+        run: node .github/tools/scripts/check-links.js --external
+        continue-on-error: true
+
       - name: Lint Markdown files
         run: |
           npx --yes markdownlint-cli \

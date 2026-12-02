@@ -10,6 +10,9 @@ docs/assets/**/*.js -linguist-documentation
 .github/tools/data/**/*.yml -linguist-documentation -linguist-vendored
 .github/tools/schemas/**/*.json -linguist-documentation -linguist-vendored
 .github/tools/scripts/**/*.sh -linguist-documentation -linguist-vendored
+.github/tools/scripts/*.js -linguist-documentation -linguist-vendored
+.github/tools/scripts/*.ps1 -linguist-documentation -linguist-vendored
+.github/tools/docker/Dockerfile -linguist-documentation -linguist-vendored
 .github/tools/tools/**/*.py -linguist-documentation -linguist-vendored
 
 # Treat release/build outputs as generated.
