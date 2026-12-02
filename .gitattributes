@@ -1,8 +1,9 @@
 # GitHub Linguist configuration
-# Count the GitHub Pages site as project source, not only documentation.
-docs/**/*.html -linguist-documentation
-docs/assets/**/*.css -linguist-documentation
-docs/assets/**/*.js -linguist-documentation
+# Keep the static GitHub Pages site classified as documentation so tooling,
+# database, and automation languages remain balanced in the Languages bar.
+docs/**/*.html linguist-documentation
+docs/assets/**/*.css linguist-documentation
+docs/assets/**/*.js linguist-documentation
 
 # Structured data layer as project source (not documentation).
 .github/tools/quiz-engine/**/*.ts -linguist-documentation -linguist-vendored
