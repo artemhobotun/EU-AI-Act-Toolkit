@@ -16,6 +16,7 @@ validate: ## Run frontmatter, link, toolkit quality, and HTML validation checks
 	npx --yes html-validate --config .github/tools/dev/htmlvalidate.json docs/*.html
 
 build: ## Rebuild search index, API JSONs, versions registry, Excel worksheets, and starter pack
+	cp .github/project/CHANGELOG.md docs/project/CHANGELOG.md
 	node .github/tools/scripts/build-search.js
 	node .github/tools/scripts/build-api.js
 	node .github/tools/scripts/build-versions.js

@@ -1901,3 +1901,49 @@ pre:hover .copy-btn, .card:hover .copy-btn {
   border-top: 1px solid var(--border);
   animation: fadeInUp 0.2s ease both;
 }
+
+/* ── Print / Save as PDF ─────────────────────── */
+@media print {
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  .sidebar,
+  .mobile-header,
+  .mobile-overlay,
+  .search-bar,
+  .theme-toggle,
+  .wizard-progress,
+  .decision-tree-graphic,
+  .btn,
+  button,
+  footer {
+    display: none !important;
+  }
+
+  .layout-wrapper,
+  .main-content,
+  .content-wrapper,
+  .quiz-card,
+  .wizard-container,
+  .wizard-result {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border-color: #cbd5e1 !important;
+  }
+
+  h1, h2, h3, h4, p, li, td, th, strong, span {
+    color: #0f172a !important;
+  }
+}
