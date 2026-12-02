@@ -35,3 +35,4 @@ flowchart TD
 ## Practical note
 
 This decision tree is a starting point, not a final legal assessment.
+

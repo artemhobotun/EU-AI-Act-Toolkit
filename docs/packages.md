@@ -36,3 +36,4 @@ The publish workflow tags the image as `ghcr.io/<lowercase-github-username>/eu-a
 ## Disclaimer
 
 The container is a static documentation and site preview only. It is not a hosted compliance system, a live service, or a production deployment. The EU AI Act Toolkit is educational and informational — not legal advice.
+

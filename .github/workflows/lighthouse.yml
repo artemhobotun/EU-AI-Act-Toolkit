@@ -34,3 +34,4 @@ jobs:
         run: |
           npm install -g @lhci/cli@0.15.1
           lhci collect --config=./.github/tools/dev/lighthouserc.js
+

@@ -41,3 +41,4 @@ Keep personal data, customer data, contracts, security details, and trade secret
 - [Disclaimer](../docs/DISCLAIMER.md)
 - [Security Policy](SECURITY.md)
 - [Discussions](https://github.com/artemhobotun/EU-AI-Act-Toolkit/discussions)
+

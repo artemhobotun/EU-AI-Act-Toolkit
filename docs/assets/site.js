@@ -524,22 +524,22 @@
   // ── SPA Page Transitions ────────────────────
   function initPageTransitions() {
     const localLinks = document.querySelectorAll('a[href]:not([target="_blank"])');
-    
+
     localLinks.forEach(link => {
       link.addEventListener('click', function(e) {
         const href = this.getAttribute('href');
-        
+
         // Ignore hashes, external links, or JS links
         if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:')) return;
-        
+
         // Ignore modifier keys
         if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
-        
+
         e.preventDefault();
-        
+
         // Add transitioning class
         document.body.classList.add('page-transitioning');
-        
+
         // Wait for animation to finish, then navigate
         setTimeout(() => {
           window.location.href = href;
@@ -568,7 +568,7 @@
     const searchModal = document.getElementById('search-modal');
     const searchInput = document.getElementById('search-input');
     const searchResults = document.getElementById('search-results');
-    
+
     // Simple static search index for GitHub Pages
     const searchIndex = [
       { title: 'Dashboard', desc: 'Home overview and quick actions', url: 'index.html' },
@@ -618,15 +618,15 @@
     searchInput.addEventListener('input', (e) => {
       const query = e.target.value.toLowerCase().trim();
       selectedIndex = -1;
-      
+
       if (!query) {
         searchResults.innerHTML = '';
         searchResults.classList.remove('has-results');
         return;
       }
 
-      const results = searchIndex.filter(item => 
-        item.title.toLowerCase().includes(query) || 
+      const results = searchIndex.filter(item =>
+        item.title.toLowerCase().includes(query) ||
         item.desc.toLowerCase().includes(query)
       );
 

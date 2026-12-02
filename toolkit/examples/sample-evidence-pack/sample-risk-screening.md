@@ -44,3 +44,4 @@ This is fictional sample content only.
 - Preliminary attention level: high
 - Escalation note: should be escalated for legal and technical review
 - Documentation to keep: inventory, screening, vendor review, decision log, human review notes
+

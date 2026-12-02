@@ -52,3 +52,4 @@ Internal productivity use still needs data handling rules and human review.
 ## Decision record
 
 See [vendor-decision-record.md](../templates/vendor-decision-record.md).
+

@@ -57,3 +57,4 @@ htmlFiles.forEach(file => {
 });
 
 console.log(`\n🎉 Added OG tags to ${updated} pages.`);
+

@@ -63,3 +63,4 @@ jobs:
         with:
           commit_message: "chore: Auto-update search index and API JSONs"
           file_pattern: "docs/search-index.json docs/api/*.json"
+

@@ -18,3 +18,4 @@ The EU AI Act is implemented over time and supported by additional guidance, sta
 - Where future dates, thresholds, or classification details matter, do not rely on static text in this repo. Check current official guidance and your actual system documentation.
 
 If you find an error or have an improvement suggestion, please open an issue or PR and include a source link where possible.
+

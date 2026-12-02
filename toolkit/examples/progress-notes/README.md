@@ -10,3 +10,4 @@ This folder is for **optional, local** readiness notes you generate while using 
 ## In the repository
 
 Only the example file and this README are tracked. Keep notes with confidential or client-specific content out of git.
+

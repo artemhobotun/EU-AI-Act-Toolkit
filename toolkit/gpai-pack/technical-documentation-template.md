@@ -39,7 +39,7 @@ version: "1.0"
 ### 3. Training Data
 
 - **Data sources:** (List major corpora, datasets)
-- **Data cutoff date:** 
+- **Data cutoff date:**
 - **Approximate size:** (tokens or GB)
 - **Languages represented:**
 - **Data filtering approach:** (e.g. quality filters, deduplication, safety filtering)

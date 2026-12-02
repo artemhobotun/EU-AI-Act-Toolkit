@@ -40,8 +40,8 @@ The following curated lists are ideal submission targets. Use the entry text bel
 
 ### 2. EU AI Office Resource List
 
-**Submission URL:** https://digital-strategy.ec.europa.eu/en/policies/european-ai-office  
-**Submission type:** Community resource / practical tool  
+**Submission URL:** https://digital-strategy.ec.europa.eu/en/policies/european-ai-office
+**Submission type:** Community resource / practical tool
 **Entry text:**
 > The EU AI Act Toolkit is an open-source GitHub repository providing practical readiness templates, checklists, and governance documentation for organisations seeking to understand and prepare for EU AI Act obligations. It covers High-Risk AI systems, GPAI model documentation, sector-specific guidance, and vendor due diligence — designed for SMEs and legal professionals.
 

@@ -25,3 +25,4 @@ Use this list to request documents from a vendor before approval.
 - Model or system information if available
 - Transparency information
 - Customer responsibility guide
+

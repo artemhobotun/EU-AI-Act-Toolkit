@@ -28,3 +28,4 @@ Use them to decide:
 - [templates/ai-use-policy-template.md](../templates/ai-use-policy-template.md)
 - [templates/ai-risk-screening-form.md](../templates/ai-risk-screening-form.md)
 - [templates/vendor-ai-questionnaire.md](../templates/vendor-ai-questionnaire.md)
+

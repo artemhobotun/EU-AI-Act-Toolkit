@@ -34,3 +34,4 @@ These notes help prepare questions for qualified review. They are not legal advi
 - Are deletion and export rights practical?
 - Are incident notification timelines clear?
 - Are AI limitations described in a way the customer can rely on operationally?
+

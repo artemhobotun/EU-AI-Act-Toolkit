@@ -71,3 +71,4 @@ Escalate to legal or technical specialists when:
 - [Vendor comparison matrix](vendor-comparison-matrix.csv)
 - [Vendor risk register](vendor-risk-register.md)
 - [Risk screening form](../../templates/ai-risk-screening-form.md)
+

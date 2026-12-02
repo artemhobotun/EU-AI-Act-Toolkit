@@ -17,3 +17,4 @@ A clear and concise description of what you expected to see or what the correct 
 
 **References (Optional but highly appreciated)**
 Link to the specific Article or Recital in the EU AI Act that supports your correction.
+

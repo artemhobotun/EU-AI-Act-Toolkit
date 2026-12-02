@@ -34,3 +34,4 @@ What to store:
 - `06-incidents/` - incident log and follow-up actions
 - `07-maintenance-reviews/` - review logs and maintenance notes
 - `08-source-notes/` - source notes and update references
+

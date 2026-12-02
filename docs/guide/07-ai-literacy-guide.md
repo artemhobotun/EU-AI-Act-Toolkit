@@ -29,3 +29,4 @@ Record template: [../templates/employee-ai-literacy-record.md](../../toolkit/tem
 - short "approved tools" page + internal policy link
 
 Policy template: [../templates/ai-use-policy-template.md](../../toolkit/templates/ai-use-policy-template.md)
+

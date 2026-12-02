@@ -50,3 +50,4 @@ body:
       options:
         - label: I understand this repository is educational and informational only.
           required: true
+

@@ -63,3 +63,4 @@ Sensitive personal data that needs extra care under privacy law.
 ## SME readiness
 
 Practical preparation for using, buying, or building AI tools with enough documentation and control to manage the risk.
+

@@ -16,3 +16,4 @@ htmlFiles.forEach(file => {
     console.log(`✅ Fixed DOI badge SVG in ${file}`);
   }
 });
+

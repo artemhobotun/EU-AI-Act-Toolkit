@@ -8,7 +8,7 @@ const index = [];
 
 files.forEach(file => {
   const content = fs.readFileSync(path.join(docsDir, file), 'utf8');
-  
+
   // Extract Title
   let title = file;
   const titleMatch = content.match(/<title>(.*?)<\/title>/);

@@ -13,13 +13,13 @@ const footerHTML = `
 for (const file of files) {
   const filePath = path.join(docsDir, file);
   let content = fs.readFileSync(filePath, 'utf-8');
-  
+
   // Remove existing footer if present to avoid duplicates
   content = content.replace(/<footer[\s\S]*?<\/footer>\s*/g, '');
-  
+
   // Insert footer right before </main>
   content = content.replace('</main>', `${footerHTML}\n  </main>`);
-  
+
   fs.writeFileSync(filePath, content);
   console.log(`Updated footer in ${file}`);
 }

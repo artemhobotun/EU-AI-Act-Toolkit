@@ -27,3 +27,4 @@ Please do the following:
 The templates are stored in the internal AI governance folder.
 
 If you are not sure whether a use case is allowed, escalate it to the AI owner or management sponsor.
+

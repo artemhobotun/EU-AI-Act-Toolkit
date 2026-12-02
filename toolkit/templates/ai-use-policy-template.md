@@ -116,3 +116,4 @@ How to request an exception:
 ## 10. Enforcement
 
 Explain consequences for repeated or intentional violations, aligned with your internal policies.
+

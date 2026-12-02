@@ -110,9 +110,9 @@ Internal documentation to retain:
 
 ## Notes
 
-**Owner name:** ________________________  
-**Date completed:** ________________________  
-**Next review date:** ________________________  
+**Owner name:** ________________________
+**Date completed:** ________________________
+**Next review date:** ________________________
 
 **Any unresolved questions or concerns?**
 

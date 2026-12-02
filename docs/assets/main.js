@@ -77,8 +77,8 @@ async function initSearch() {
       return;
     }
 
-    const results = searchIndex.filter(item => 
-      item.title.toLowerCase().includes(query) || 
+    const results = searchIndex.filter(item =>
+      item.title.toLowerCase().includes(query) ||
       item.content.toLowerCase().includes(query)
     );
 
@@ -154,29 +154,29 @@ function initGlossary() {
         const frag = document.createDocumentFragment();
         let lastIndex = 0;
         let match;
-        
+
         // Reset regex state
         regex.lastIndex = 0;
-        
+
         while ((match = regex.exec(node.nodeValue)) !== null) {
           // Push preceding text
           frag.appendChild(document.createTextNode(node.nodeValue.substring(lastIndex, match.index)));
-          
+
           // Create tooltip span
           const term = match[1];
           const span = document.createElement('span');
           span.className = 'glossary-term';
           span.textContent = term;
-          
+
           const tooltip = document.createElement('div');
           tooltip.className = 'tooltip-box';
           tooltip.textContent = glossaryDict[term];
           span.appendChild(tooltip);
-          
+
           frag.appendChild(span);
           lastIndex = regex.lastIndex;
         }
-        
+
         frag.appendChild(document.createTextNode(node.nodeValue.substring(lastIndex)));
         node.parentNode.replaceChild(frag, node);
       }
@@ -206,13 +206,13 @@ function initPrintAndCopy() {
     const copyBtn = document.createElement('button');
     copyBtn.className = 'copy-btn';
     copyBtn.textContent = 'Copy';
-    
+
     copyBtn.addEventListener('click', () => {
       navigator.clipboard.writeText(block.textContent.replace('Copy', '').trim());
       copyBtn.textContent = 'Copied!';
       setTimeout(() => copyBtn.textContent = 'Copy', 2000);
     });
-    
+
     block.appendChild(copyBtn);
   });
 }
@@ -242,7 +242,7 @@ function initCountdown() {
   function update() {
     const now = new Date();
     let currentDead;
-    
+
     if (activeIndex === -1) {
       currentDead = deadlines.find(d => d.date > now);
       if (!currentDead) {

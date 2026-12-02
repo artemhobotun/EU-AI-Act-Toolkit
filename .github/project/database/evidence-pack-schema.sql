@@ -163,3 +163,4 @@ CREATE INDEX IF NOT EXISTS idx_ai_systems_review_status ON ai_systems(review_sta
 CREATE INDEX IF NOT EXISTS idx_vendors_review_status ON vendors(review_status);
 CREATE INDEX IF NOT EXISTS idx_incidents_severity ON incidents(severity);
 CREATE INDEX IF NOT EXISTS idx_incidents_resolved ON incidents(resolved_date);
+

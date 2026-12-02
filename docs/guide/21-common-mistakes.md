@@ -12,3 +12,4 @@
 - forgetting to update documents
 
 These mistakes are common in small teams because AI adoption often starts informally. The toolkit is meant to reduce that drift.
+

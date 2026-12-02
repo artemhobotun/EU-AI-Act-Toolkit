@@ -17,3 +17,4 @@ Use these templates as a practical starting point and adapt them to your sector,
 | [vendor-comparison-matrix.csv](../vendor-pack/templates/vendor-comparison-matrix.csv) | CSV | Compare vendors side by side | When evaluating multiple vendors |
 | [vendor-risk-register.md](../vendor-pack/templates/vendor-risk-register.md) | Markdown | Track vendor risks | During review and escalation |
 | [vendor-decision-record.md](../vendor-pack/templates/vendor-decision-record.md) | Markdown | Record vendor decisions | After evaluation |
+

@@ -24,3 +24,4 @@ rm -f "$ZIP_PATH"
   docs/guide/17-downloadable-toolkit-pack.md)
 
 printf 'Starter pack ZIP created: %s\n' "$ZIP_PATH"
+

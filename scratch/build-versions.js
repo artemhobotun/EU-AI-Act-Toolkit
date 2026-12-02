@@ -82,3 +82,4 @@ fs.writeFileSync(path.join(apiDir, 'versions.json'), JSON.stringify({
 console.log(`✅ Generated api/versions.json — ${versions.length} templates tracked`);
 if (needsReview.length) console.log(`⚠️  ${needsReview.length} template(s) need review`);
 if (outdated.length) console.log(`❌  ${outdated.length} template(s) are outdated`);
+

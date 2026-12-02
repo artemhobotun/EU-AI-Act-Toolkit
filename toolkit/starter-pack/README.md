@@ -41,3 +41,4 @@ This starter pack is a lightweight entry point for SMEs that want to get organiz
 ## Vendor review
 
 For buying or renewing AI-enabled SaaS tools, use the [Vendor Assessment Pack](../vendor-pack/README.md).
+

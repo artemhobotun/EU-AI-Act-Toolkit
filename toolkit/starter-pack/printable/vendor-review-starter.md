@@ -20,3 +20,4 @@ Ask the vendor:
 - What audit logs exist?
 - What transparency information is provided?
 - What support is available for EU AI Act readiness?
+

@@ -18,3 +18,4 @@ EU AI Act obligations depend on your specific AI system and context, including (
 The toolkit is intentionally simplified to be practical for SMEs. It supports readiness, screening, and documentation work, but it does not provide compliance assurance.
 
 Always check official EU sources for updates and guidance.
+

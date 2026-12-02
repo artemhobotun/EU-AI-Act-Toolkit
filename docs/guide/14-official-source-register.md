@@ -37,3 +37,4 @@ SMEs should check national competent authority information, local enforcement gu
 - Prefer "may require review" over categorical claims
 - Update [docs/guide/10-source-notes.md](10-source-notes.md) when source assumptions change
 - Record updates in [CHANGELOG.md](../../.github/project/CHANGELOG.md)
+

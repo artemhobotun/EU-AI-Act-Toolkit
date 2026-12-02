@@ -28,3 +28,4 @@ Most important files:
 - [AI tool inventory starter](printable/ai-tool-inventory-starter.md)
 - [Basic risk screening starter](printable/basic-risk-screening-starter.md)
 - [Vendor review starter](printable/vendor-review-starter.md)
+

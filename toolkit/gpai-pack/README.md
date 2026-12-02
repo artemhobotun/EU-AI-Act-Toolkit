@@ -51,3 +51,4 @@ A GPAI model is classified as **systemic risk** if trained using compute exceedi
 ---
 
 *Not legal advice. Consult qualified counsel for compliance decisions.*
+

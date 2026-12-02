@@ -21,3 +21,4 @@ Track vendor risks that may need deeper review or mitigation.
 | VR-005 |  |  | Unclear subprocessors |  |  |  |  |  |  |  |  |
 | VR-006 |  |  | Sensitive use case |  |  |  |  |  |  |  |  |
 | VR-007 |  |  | Insufficient documentation |  |  |  |  |  |  |  |  |
+
