@@ -6,10 +6,8 @@
 |---|---|
 | `main` | Production stable |
 | `codex/main` | Manual Codex work |
-| `claude/main` | Manual Claude work |
 | `ag/feature-*`| Temporary feature branches for Antigravity IDE (must merge to main) |
 | `codex/night-work` | Autonomous Codex via ai-later |
-| `claude/night-work` | Autonomous Claude via ai-later |
 
 ## Core rules
 
