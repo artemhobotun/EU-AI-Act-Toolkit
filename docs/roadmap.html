@@ -91,7 +91,7 @@
       <a href="resources.html">Resources</a>
     </nav>
     <div style="display: flex; gap: 16px; align-items: center; margin-left: 24px;">
-      <button id="search-btn" class="btn btn-outline" style="padding: 6px 12px; font-size: 13px; gap: 8px;">
+      <button type="button" id="search-btn" class="btn btn-outline" style="padding: 6px 12px; font-size: 13px; gap: 8px;">
         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
         Search <span style="opacity: 0.5; font-size: 11px;">Cmd+K</span>
       </button>
@@ -100,7 +100,7 @@
           <option disabled>FR (Soon)</option>
           <option disabled>DE (Soon)</option>
         </select>
-        <button id="theme-toggle" style="background:none; border:none; color:inherit; cursor:pointer; padding:4px;">
+        <button type="button" id="theme-toggle" style="background:none; border:none; color:inherit; cursor:pointer; padding:4px;">
         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
       </button>
     </div>
@@ -149,7 +149,7 @@
         </div>
 
         <div style="display: flex; justify-content: center; width: 100%;">
-          <button class="btn btn-outline btn-sm" id="btn-next-deadline" style="width: auto; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; padding: 6px 16px; height: auto; border-color: rgba(59, 130, 246, 0.3); background: rgba(59, 130, 246, 0.05); color: #fff;">
+          <button type="button" class="btn btn-outline btn-sm" id="btn-next-deadline" style="width: auto; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; padding: 6px 16px; height: auto; border-color: rgba(59, 130, 246, 0.3); background: rgba(59, 130, 246, 0.05); color: #fff;">
             Switch Compliance Milestone ⇥
           </button>
         </div>
@@ -175,12 +175,12 @@
           <div style="display: flex; flex-direction: column; gap: var(--s-2); flex: 1; min-width: 250px;">
             <span style="font-size: 10px; font-weight: 800; text-transform: uppercase; color: var(--text-muted); letter-spacing: 0.5px;">Filter by Regulatory Phase</span>
             <div style="display: flex; flex-wrap: wrap; gap: 6px;" id="year-filters">
-              <button class="btn btn-sm btn-outline filter-btn active-filter" data-year="all" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">All Phases</button>
-              <button class="btn btn-sm btn-outline filter-btn" data-year="2024" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">2024</button>
-              <button class="btn btn-sm btn-outline filter-btn" data-year="2025" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">2025</button>
-              <button class="btn btn-sm btn-outline filter-btn" data-year="2026" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">2026</button>
-              <button class="btn btn-sm btn-outline filter-btn" data-year="2027" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">2027</button>
-              <button class="btn btn-sm btn-outline filter-btn" data-year="future" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">2028 - 2031</button>
+              <button type="button" class="btn btn-sm btn-outline filter-btn active-filter" data-year="all" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">All Phases</button>
+              <button type="button" class="btn btn-sm btn-outline filter-btn" data-year="2024" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">2024</button>
+              <button type="button" class="btn btn-sm btn-outline filter-btn" data-year="2025" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">2025</button>
+              <button type="button" class="btn btn-sm btn-outline filter-btn" data-year="2026" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">2026</button>
+              <button type="button" class="btn btn-sm btn-outline filter-btn" data-year="2027" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">2027</button>
+              <button type="button" class="btn btn-sm btn-outline filter-btn" data-year="future" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">2028 - 2031</button>
             </div>
           </div>
 
@@ -188,11 +188,11 @@
           <div style="display: flex; flex-direction: column; gap: var(--s-2); flex: 1.2; min-width: 280px;">
             <span style="font-size: 10px; font-weight: 800; text-transform: uppercase; color: var(--text-muted); letter-spacing: 0.5px;">Filter by Primary Subject</span>
             <div style="display: flex; flex-wrap: wrap; gap: 6px;" id="actor-filters">
-              <button class="btn btn-sm btn-outline filter-btn active-filter" data-actor="all" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">All Subjects</button>
-              <button class="btn btn-sm btn-outline filter-btn" data-actor="general" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">⏱️ Application Scope</button>
-              <button class="btn btn-sm btn-outline filter-btn" data-actor="commission" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">🇪🇺 EU Commission</button>
-              <button class="btn btn-sm btn-outline filter-btn" data-actor="memberstates" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">🏛️ Member States</button>
-              <button class="btn btn-sm btn-outline filter-btn" data-actor="providers" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">🏢 Businesses</button>
+              <button type="button" class="btn btn-sm btn-outline filter-btn active-filter" data-actor="all" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">All Subjects</button>
+              <button type="button" class="btn btn-sm btn-outline filter-btn" data-actor="general" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">⏱️ Application Scope</button>
+              <button type="button" class="btn btn-sm btn-outline filter-btn" data-actor="commission" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">🇪🇺 EU Commission</button>
+              <button type="button" class="btn btn-sm btn-outline filter-btn" data-actor="memberstates" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">🏛️ Member States</button>
+              <button type="button" class="btn btn-sm btn-outline filter-btn" data-actor="providers" style="padding: 4px 10px; font-size: 11px; height: auto; text-transform: none; letter-spacing: 0;">🏢 Businesses</button>
             </div>
           </div>
         </div>
@@ -233,7 +233,7 @@
           <span class="timeline-badge badge-general">General Enforcement</span>
           <h3>Unacceptable Risk Market Bans</h3>
           <p>Strict European market prohibitions go into active effect. AI systems deemed as presenting unacceptable societal risks (e.g., social scoring, cognitive manipulation, facial biometric scraping) are permanently banned. Organizations must also begin workplace AI literacy training.</p>
-          <span class="law-ref">Article 113(a) & Recital 179</span>
+          <span class="law-ref">Article 113(a) &amp; Recital 179</span>
         </div>
       </div>
 
@@ -253,7 +253,7 @@
         <div class="roadmap-content">
           <div class="roadmap-date">August 2, 2025</div>
           <span class="timeline-badge badge-general">General Enforcement</span>
-          <h3>GPAI Model Rules & Governance Launch</h3>
+          <h3>GPAI Model Rules &amp; Governance Launch</h3>
           <p>Regulatory frameworks activate. Obligations for General-Purpose AI (GPAI) model providers become legally binding. Rules regarding Notified Bodies (independent conformity assessment agencies), confidentiality provisions, and penalty rules also become active.</p>
           <span class="law-ref">Article 113(b)</span>
         </div>
@@ -286,7 +286,7 @@
         <div class="roadmap-content">
           <div class="roadmap-date">August 2, 2025</div>
           <span class="timeline-badge badge-memberstates">Member States</span>
-          <h3>Fines & Penalty Systems Codification</h3>
+          <h3>Fines &amp; Penalty Systems Codification</h3>
           <p>Member States must draft and formalize local penalty structures and administrative fine parameters to discipline violations of the regulation, communicating the implemented systems directly to the EU Commission.</p>
           <span class="law-ref">Recital 179</span>
         </div>
@@ -300,7 +300,7 @@
           <span class="timeline-badge badge-commission">EU Commission</span>
           <h3>High-Risk Post-Market Tracking Guidelines</h3>
           <p>The European Commission publishes explicit operational guidelines clarifying high-risk AI system categorizations and setting post-market tracking parameters for providers of complex systems.</p>
-          <span class="law-ref">Article 6(5) & Article 72(3)</span>
+          <span class="law-ref">Article 6(5) &amp; Article 72(3)</span>
         </div>
       </div>
 
@@ -311,7 +311,7 @@
           <span class="timeline-badge badge-general">General Enforcement</span>
           <h3>Annex III High-Risk Systems Application</h3>
           <p>Enforcement extends to high-risk systems under Annex III. This triggers compliance protocols for biometrics, infrastructure, employment/HR, and law enforcement applications. Additionally, all Member States must establish at least one operational national sandbox.</p>
-          <span class="law-ref">Article 113 & Article 57(1)</span>
+          <span class="law-ref">Article 113 &amp; Article 57(1)</span>
         </div>
       </div>
 
@@ -346,7 +346,7 @@
           <span class="timeline-badge badge-commission">EU Commission</span>
           <h3>AI Office Effectiveness Assessment</h3>
           <p>The Commission completes a performance and governance evaluation of the European AI Office, analyzing institutional effectiveness. Concurrently, a progress review evaluates energy-efficient model standards and voluntary industry codes of conduct.</p>
-          <span class="law-ref">Article 112(5) & Article 112(7)</span>
+          <span class="law-ref">Article 112(5) &amp; Article 112(7)</span>
         </div>
       </div>
 
@@ -357,7 +357,7 @@
           <span class="timeline-badge badge-commission">EU Commission</span>
           <h3>First Structural Regulatory Review</h3>
           <p>A comprehensive review of the AI Act is prepared for the European Parliament. This covers critical reassessments of Annex III high-risk boundaries, transparency measures, and the Commission's delegate powers to modify annexes.</p>
-          <span class="law-ref">Article 112(3) & Article 97(2)</span>
+          <span class="law-ref">Article 112(3) &amp; Article 97(2)</span>
         </div>
       </div>
 
@@ -368,7 +368,7 @@
           <span class="timeline-badge badge-general">General Enforcement</span>
           <h3>Public Sector High-Risk AI Deadline</h3>
           <p>High-risk AI systems implemented by public bodies and administrative agencies must reach complete compliance. Additionally, components of EU large-scale information platforms (Annex X) must be modernized to match the AI Act by December 31, 2030.</p>
-          <span class="law-ref">Article 111(2) & Article 111(1)</span>
+          <span class="law-ref">Article 111(2) &amp; Article 111(1)</span>
         </div>
       </div>
 

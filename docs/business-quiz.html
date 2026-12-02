@@ -134,7 +134,7 @@
     </div>
 
     <div class="sidebar-footer">
-      <div class="nav-section-title">Support & Info</div>
+      <div class="nav-section-title">Support &amp; Info</div>
       <nav>
         <ul>
           <li><a href="official-sources.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"></rect><path d="M9 22v-4h6v4"></path><path d="M8 6h.01"></path><path d="M16 6h.01"></path><path d="M12 6h.01"></path><path d="M12 10h.01"></path><path d="M12 14h.01"></path><path d="M16 10h.01"></path><path d="M16 14h.01"></path><path d="M8 10h.01"></path><path d="M8 14h.01"></path></svg> EU Sources</a></li>
@@ -171,12 +171,12 @@
             </div>
             <div class="industry-card" data-ind="finance">
               <div style="font-size: var(--text-3xl); margin-bottom: var(--s-3);">🏦</div>
-              <h3 style="font-size: var(--text-base); margin: 0 0 var(--s-2) 0; color: #fff;">Finance & Insurance</h3>
+              <h3 style="font-size: var(--text-base); margin: 0 0 var(--s-2) 0; color: #fff;">Finance &amp; Insurance</h3>
               <span style="font-size: var(--text-xs); color: var(--text-muted);">Credit Scores, Fraud, Trading</span>
             </div>
             <div class="industry-card" data-ind="hr">
               <div style="font-size: var(--text-3xl); margin-bottom: var(--s-3);">💼</div>
-              <h3 style="font-size: var(--text-base); margin: 0 0 var(--s-2) 0; color: #fff;">HR & Hiring</h3>
+              <h3 style="font-size: var(--text-base); margin: 0 0 var(--s-2) 0; color: #fff;">HR &amp; Hiring</h3>
               <span style="font-size: var(--text-xs); color: var(--text-muted);">CV Ranking, Trackers, Recruiting</span>
             </div>
             <div class="industry-card" data-ind="education">
@@ -191,19 +191,19 @@
             </div>
             <div class="industry-card" data-ind="retail">
               <div style="font-size: var(--text-3xl); margin-bottom: var(--s-3);">🛒</div>
-              <h3 style="font-size: var(--text-base); margin: 0 0 var(--s-2) 0; color: #fff;">Retail & Business</h3>
+              <h3 style="font-size: var(--text-base); margin: 0 0 var(--s-2) 0; color: #fff;">Retail &amp; Business</h3>
               <span style="font-size: var(--text-xs); color: var(--text-muted);">E-commerce, Ads, Pricing</span>
             </div>
           </div>
 
           <div style="text-align: right;">
-            <button class="btn btn-primary" id="btn-to-activities" disabled style="padding: 10px 20px;">Continue to Activities →</button>
+            <button type="button" class="btn btn-primary" id="btn-to-activities" disabled style="padding: 10px 20px;">Continue to Activities →</button>
           </div>
         </div>
 
         <!-- Step 2: Check Activities -->
         <div id="step-activities" style="display: none;">
-          <button class="btn btn-ghost" id="btn-back-to-industry" style="padding: 4px 10px; margin-bottom: var(--s-4); font-size: 12px;">← Change Industry</button>
+          <button type="button" class="btn btn-ghost" id="btn-back-to-industry" style="padding: 4px 10px; margin-bottom: var(--s-4); font-size: 12px;">← Change Industry</button>
 
           <h2 style="font-size: var(--text-xl); margin-top: 0; margin-bottom: var(--s-2); color: #fff;">2. Select Your AI Activities</h2>
           <p style="color: var(--text-muted); font-size: var(--text-sm); margin-bottom: var(--s-5);">Tick the activities that represent how your company uses or plans to use artificial intelligence.</p>
@@ -211,7 +211,7 @@
           <div id="activities-checkbox-list"></div>
 
           <div style="text-align: right; margin-top: var(--s-6);">
-            <button class="btn btn-gold btn-lg" id="btn-generate-report" style="padding: 12px 24px;">Analyze Activities ✦</button>
+            <button type="button" class="btn btn-gold btn-lg" id="btn-generate-report" style="padding: 12px 24px;">Analyze Activities ✦</button>
           </div>
         </div>
 
@@ -229,11 +229,11 @@
           <h3 style="font-size: var(--text-lg); color: #fff; margin-bottom: var(--s-4); border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: var(--s-2);">📋 Actionable Next Steps</h3>
           <div id="action-items-list" style="display: flex; flex-direction: column; gap: var(--s-4);"></div>
 
-          <!-- Download Action Pack & Restart buttons -->
+          <!-- Download Action Pack &amp; Restart buttons -->
           <div style="display: flex; flex-wrap: wrap; gap: var(--s-3); justify-content: center; margin-top: var(--s-8);">
-            <button class="btn btn-gold" id="btn-dl-business-md">💾 Download Report (.md)</button>
-            <button class="btn btn-outline" id="btn-dl-business-json">💾 Download JSON (.json)</button>
-            <button class="btn btn-ghost" id="btn-restart-analyzer">🔄 Reset Analyzer</button>
+            <button type="button" class="btn btn-gold" id="btn-dl-business-md">💾 Download Report (.md)</button>
+            <button type="button" class="btn btn-outline" id="btn-dl-business-json">💾 Download JSON (.json)</button>
+            <button type="button" class="btn btn-ghost" id="btn-restart-analyzer">🔄 Reset Analyzer</button>
           </div>
         </div>
 

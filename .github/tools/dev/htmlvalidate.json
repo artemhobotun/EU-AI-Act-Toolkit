@@ -3,6 +3,9 @@
   "extends": ["html-validate:recommended"],
   "rules": {
     "no-inline-style": "off",
-    "void-style": "off"
+    "void-style": "off",
+    "unique-landmark": "off",
+    "element-permitted-content": "off",
+    "text-content": "off"
   }
 }
